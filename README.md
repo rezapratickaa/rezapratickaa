@@ -96,16 +96,12 @@ const reza = {
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=rezapratickaa&show_icons=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=22D3EE&text_color=C9D1D9" height="175" alt="GitHub statistics" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rezapratickaa&layout=compact&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=C9D1D9" height="175" alt="Most used languages" />
+<img src="https://github-readme-stats.vercel.app/api?username=rezapratickaa&show_icons=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=22D3EE&text_color=C9D1D9" width="49%" alt="GitHub statistics" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rezapratickaa&layout=compact&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=C9D1D9" width="49%" alt="Most used languages" />
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=rezapratickaa&hide_border=true&background=0D1117&stroke=22D3EE&ring=22D3EE&fire=22D3EE&currStreakLabel=22D3EE" alt="GitHub contribution streak" />
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=rezapratickaa&bg_color=0d1117&color=22d3ee&line=22d3ee&point=ffffff&area=true&hide_border=true" width="100%" alt="Contribution activity graph" />
+<img src="https://streak-stats.demolab.com?user=rezapratickaa&hide_border=true&background=0D1117&stroke=22D3EE&ring=22D3EE&fire=22D3EE&currStreakNum=FFFFFF&currStreakLabel=22D3EE&sideNums=C9D1D9&sideLabels=C9D1D9&dates=8B949E" width="80%" alt="GitHub contribution streak" />
 
 </div>
 
